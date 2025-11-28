@@ -1,0 +1,379 @@
+body{
+     overflow-x: hidden;
+     margin: 0px;
+}
+.tsk{
+    width: 100%;
+    height:100px;
+    background-color:rgb(8, 13, 17);
+    color: aquamarine;
+   display: flex;
+   margin: left 20px right 20px;
+}
+.logn{
+    font-size: 35px;
+    font-weight: 100px;
+    position: absolute;
+    left: 200px;
+    }
+    .tsk i {
+        position: relative;
+        left: 83%;
+    }
+    .tsk i:hover{
+        color: cadetblue;
+    }
+.tsk li{
+    display:inline-block;
+    margin-left: 50px;
+    font-size: large;
+    position: relative;
+    left: 600px;
+    margin: 20px;
+}
+.tsk li:hover{
+    cursor: pointer;
+    color: cadetblue;
+}
+.backgrund{ 
+    width: 100%;
+    height: 100%;
+    background-image: url(pictures/1e3643_0643d259faaa4532a6868cae979ac775~mv2_d_5184_3456_s_4_2.avif);
+    background-attachment: fixed;
+}
+
+.pic{
+    width: 100%;
+    height: 100%;
+    background-size: contain;
+    position: relative;
+    right: 0px;
+            
+    
+
+}
+
+.imo{
+    width: 100%;
+    height: 100%;
+    background-attachment: fixed;
+}
+.pic h1{
+    text-align: center;
+    font-size: 200px;
+    position: relative;
+    bottom: 1150px;
+    color:black;
+
+}
+.pic p{
+    text-align: right;
+    font-size: 30px;
+    position: relative;
+    bottom: 1300px; 
+    right: 600px;
+    color:black;
+    letter-spacing: 5px;
+}
+.butt{
+    
+    border: 15px;
+    background-color:aquamarine;
+    width: 150px;
+    height: 35px;
+    position:relative;
+    bottom: 1300px;
+    left: 500px;
+    text-align: center;
+    padding: 15px;
+    margin: 15px; 
+    text-align: center;
+    font-size: 20px;
+}
+.butt:hover{
+    background-color: cadetblue;
+    color: aliceblue;
+}
+#kia{
+
+}
+.rr{
+    width: 100%;
+    height: 100%;
+}
+.res{
+    width: 50%;
+    height: 50%;
+    background-color: azure;
+    position: relative;
+    left: 22%;
+    bottom: 560px;
+    padding: 50px 50px;
+}
+.res h1{
+    text-align: center;
+    font-size: 80px;
+}
+.res p{
+    text-align: center;
+    font-size: large;
+} 
+.tom{
+    width: 100%;
+    height: 100%; 
+    background-color: azure;
+    position: relative;
+    bottom: 500px;
+    padding: 20px;
+}
+
+.tom h1{
+    text-align: center;
+    font-size: 80px;
+}
+.tom p{
+    text-align: center;
+    font-size: large;
+}
+.phto{
+  display: flex;               
+  flex-direction: row;      
+  justify-content: center;     
+  gap: 10px;                  
+  background-color: azure;   
+  padding: 10px;
+    display: flex;      
+  overflow-x: auto;
+  position: relative;
+  bottom: 500px; 
+  padding:30px;
+}
+
+.phto  img{
+  width: 400px;     
+  height: auto;     
+  border-radius: 8px; 
+} 
+.phto img:hover{
+    opacity: .6;
+}
+.bod{
+    background-color: aquamarine; 
+    padding: 20px;
+    position: relative;
+    bottom: 500px;
+}
+.bod h1{
+    text-align: center;
+    font-size: 80px;
+}
+.bod p{
+    font-size: large; 
+    text-align: center;
+}
+
+
+.imges{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;   
+  height: 100vh; 
+  position: relative;
+  bottom: 500px;
+}
+
+.imges div {
+  overflow: hidden; 
+}
+.imges img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block;
+} 
+
+.imges div:hover{
+    opacity: .6;
+
+}
+
+.tete{ 
+    width: 100%;
+    height: 100%;
+    background-color: azure;
+    padding: 20px;
+    position: relative;
+    bottom: 500px; 
+
+
+}
+.tete h1{
+    font-size: 80px;
+    text-align: center;
+}
+.tete p{
+    text-align: center;
+    font-size: large;
+}  
+
+.mm{
+    display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: px;
+        text-align: cente
+
+
+
+}
+.mm i{
+    color: black; 
+
+}
+.qww{
+    width: 100%;
+    height: 100%;
+    background-image: url(pictures/1e3643_6b202171835a44438a999f773fe0e77f~mv2_d_7360_5068_s_4_2.avif);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: 1500px;
+    padding: 20px;
+    position: relative;
+
+    left:5px;
+    bottom: 500px;
+}
+.qww:hover{
+
+}
+.qww h1{
+    text-align: center;
+    font-size: 80px;
+    color:black;
+
+}
+.qww h1 p:hover{
+    background-attachment: fixed;
+}
+.qww p{
+    text-align: center;
+    font-size: large;
+    color: black;
+}
+.qww #typ{
+    border: 10px;
+    padding: 10px 15px;
+    
+
+} 
+.subscribe-box {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.subscribe-box label {
+  display: block;        
+  margin-bottom: 8px;    
+  font-size: 16px;
+  color:black;
+}
+.subscribe-box input {
+  background-color: transparent;  
+  padding: 12px;
+  width: 300px;
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.subscribe-box button {
+  display: block;
+  margin: auto;
+  padding: 12px 25px;
+  background-color:aquamarine;
+  color:black;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  width:330px ;
+}
+.subscribe-box input:hover{ 
+    background-color: cadetblue;
+}
+
+.subscribe-box button:hover {
+  background-color: cadetblue;
+}
+
+.mm { 
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px;
+  margin: 100px;
+  padding: 150px; 
+  position: relative;
+  bottom: 250px;
+}
+
+.mm:hover {
+  transform: translateY(-5px);
+}
+
+.mm i {
+  font-size: 30px;
+  margin-bottom: 10px;
+  padding: 20px;
+  position: relative;
+  top: 50px
+}
+.button{
+    border: 15px;
+    background-color:aquamarine;
+    width: 150px;
+    height: 35px;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    padding: 15px;
+    margin: 15px; 
+    text-align: center;
+    font-size: 20px;
+}
+.button:hover{
+    background-color:cadetblue;
+    color: aliceblue;
+}
+.maps{
+    position: relative;
+    bottom: 499px;
+    width: 100%;
+    height: 1000px;
+}
+.maps iframe{
+    width: 100%;
+    height: 100%;
+}
+.foltr{  
+    color: aquamarine;
+    background-color: rgb(8, 13, 17);
+    width: 100%;
+    height: 100%;
+    position: relative;
+    padding: 20px;
+
+}
+.foltr p{
+    font-size: 20px;
+    position: relative;
+    left: 100px;
+    top: 10px;
+}
+.foltr i{
+    position: relative;
+    left: 1000px;
+    bottom: 30px;
+    display:inline;
+    padding: 25px;
+    width: 100px;
+    height: 50px;
+}
+
